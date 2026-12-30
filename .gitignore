@@ -1,0 +1,11 @@
+.gradle/
+**/build/
+**/.idea/
+**/local.properties
+__pycache__/
+*.pyc
+backend/jobs/
+backend/Hunyuan3D-2/
+backend/static/model-viewer.min.js
+.env
+.venv/
