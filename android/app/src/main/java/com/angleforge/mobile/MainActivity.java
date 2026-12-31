@@ -138,6 +138,11 @@ public class MainActivity extends Activity {
         top.addView(settings,new LinearLayout.LayoutParams(dp(92),dp(42)));
         full(body,top,-2);
         connection=txt("Not connected",13,MUTED,false);full(body,connection,-2);
+        gap(body,16);
+        Button offline=btn("Open GLB · Offline viewer",true);
+        offline.setOnClickListener(v->startActivity(new Intent(this,OfflineActivity.class)));
+        full(body,offline,52);
+        full(body,txt("Open a GLB from free Colab or your phone. No GPU server required.",13,MUTED,false),-2);
         gap(body,24);
         full(body,txt("New reconstruction",22,TEXT,true),-2);
         full(body,txt("Add photos of the same subject from different sides.",14,MUTED,false),-2);
